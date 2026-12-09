@@ -34,7 +34,6 @@ a její oficiální dokumentaci. Potom:
 5. vytvořte `requirements.txt`, `.gitignore` a krátký `README.md`.
 
 Do README zapište přesné příkazy pro přípravu a spuštění projektu.
-
 ## 2. První příkaz ★
 
 Napište `main.py`, který pomocí knihovny Click přijme volbu `--name`
